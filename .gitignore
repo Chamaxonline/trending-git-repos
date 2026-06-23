@@ -427,3 +427,9 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Azure Functions — never commit local secrets
+**/local.settings.json
+
+# Azurite local storage emulator data
+azurite-data/
